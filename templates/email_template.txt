@@ -1,0 +1,18 @@
+Subject: Improving Online Presence for {{ business_name }}
+
+Hi {{ business_name }},
+
+I came across your business while looking for reputable {{ industry }} in {{ city }}. I really liked what you're doing.
+
+I noticed a few quick opportunities that could help {{ business_name }} attract more local customers:
+- Optimize your website for local search
+- Strengthen Google Business Profile signals
+- Improve conversion paths on key service pages
+
+Would you be open to a short 10-minute call this week? Happy to send a couple of quick-win ideas first.
+
+Best regards,
+{{ sender_name }}
+{{ sender_title }}
+{{ sender_company }}
+{{ sender_phone }}

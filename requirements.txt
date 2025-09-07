@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+pandas
+Jinja2
+selenium
+python-dotenv
+# Optional for Gmail API sending (only needed if using --gmail)
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+pytest

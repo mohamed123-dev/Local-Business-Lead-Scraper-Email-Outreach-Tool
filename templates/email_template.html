@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Outreach</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.45; color:#222; }
+    .highlight { color:#2563eb; }
+    .small { font-size: 12px; color:#666; margin-top:24px; }
+  </style>
+</head>
+<body>
+  <p>Hi <strong>{{ business_name }}</strong>,</p>
+  <p>I came across your business while researching reputable <strong>{{ industry }}</strong> companies in {{ city }}.</p>
+  <p>I spotted a few quick opportunities that could help <span class="highlight">{{ business_name }}</span> attract more local customers:</p>
+  <ul>
+    <li>Improve local search visibility with structured data</li>
+    <li>Enhance Google Business Profile engagement signals</li>
+    <li>Refine service page conversion pathways</li>
+  </ul>
+  <p>Would you be open to a short 10-minute call this week? Happy to send a quick-win breakdown first.</p>
+  <p>Best,<br>
+  {{ sender_name }} – {{ sender_title }}<br>
+  {{ sender_company }}<br>
+  {{ sender_phone }}</p>
+  <p class="small">If this isn't relevant, feel free to ignore or reply STOP.</p>
+</body>
+</html>
